@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755458576249",
+    "project_id": "myboatapplication",
+    "storage_bucket": "myboatapplication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755458576249:android:8a1a497db9f788d865e9a8",
+        "android_client_info": {
+          "package_name": "com.example.autoboat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeuqUBHWCPSnh4Nm99Glf3dCTwztfsSFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

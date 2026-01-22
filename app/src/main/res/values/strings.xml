@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Boat App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="command_center">Command Center</string>
+    <string name="security_title">Security</string>
+    <string name="update_password_subtitle">Update your account password</string>
+    <string name="current_password_hint">Current Password</string>
+    <string name="new_password_hint">New Password</string>
+    <string name="confirm_password_hint">Confirm New Password</string>
+    <string name="update_password_button">UPDATE PASSWORD</string>
+</resources>

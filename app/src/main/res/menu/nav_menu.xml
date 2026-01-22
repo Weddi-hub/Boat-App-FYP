@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_boat_state"
+            android:title="Control Center" />
+        
+        <item
+            android:id="@+id/nav_edit_details"
+            android:icon="@drawable/ic_direction"
+            android:title="Account Settings" />
+        
+        <item
+            android:id="@+id/nav_change_password"
+            android:icon="@drawable/ic_boat_state"
+            android:title="Security" />
+    </group>
+
+    <item android:title="System">
+        <menu>
+            <item
+                android:id="@+id/nav_change_theme"
+                android:icon="@drawable/ic_speedometer"
+                android:title="Display Theme" />
+            <item
+                android:id="@+id/nav_customer_service"
+                android:icon="@drawable/ic_gps"
+                android:title="Support Guide" />
+            <item
+                android:id="@+id/nav_version"
+                android:icon="@drawable/ic_speed"
+                android:title="System Info" />
+        </menu>
+    </item>
+
+    <item android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_arrow_up"
+                android:title="Disconnect &amp; Logout" />
+        </menu>
+    </item>
+</menu>

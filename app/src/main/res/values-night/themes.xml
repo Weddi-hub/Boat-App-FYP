@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Dark) -->
+    <style name="Base.Theme.AutoBoat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorAccent</item>
+        <item name="colorPrimaryVariant">@color/dk_bg</item>
+        <item name="colorOnPrimary">@color/dk_bg</item>
+        
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/dk_bg</item>
+        
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/dk_bg</item>
+        
+        <!-- Background and surface colors -->
+        <item name="android:windowBackground">@color/dk_bg</item>
+        <item name="colorSurface">@color/dk_surface</item>
+        <item name="colorOnSurface">@color/dk_text_primary</item>
+
+
+    </style>
+</resources>

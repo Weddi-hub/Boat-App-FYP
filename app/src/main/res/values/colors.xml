@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Branding & Status -->
+    <color name="colorAccent">#00BFA5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="red">#FF5252</color>
+    <color name="green">#2ECC71</color>
+    <color name="orange">#FFAB40</color>
+    <color name="errorColor">#E74C3C</color>
+
+    <!-- LIGHT PALETTE -->
+    <color name="lt_bg">#F0F2F5</color>
+    <color name="lt_surface">#FFFFFF</color>
+    <color name="lt_text_primary">#1A202C</color>
+    <color name="lt_text_secondary">#4A5568</color>
+    <color name="lt_border">#DDDFE2</color>
+
+    <!-- DARK PALETTE -->
+    <color name="dk_bg">#0A192F</color>
+    <color name="dk_surface">#112240</color>
+    <color name="dk_text_primary">#CCD6F6</color>
+    <color name="dk_text_secondary">#8892B0</color>
+    <color name="dk_border">#233554</color>
+
+    <!-- Legacy Compatibility Mappings (Fallback) -->
+    <color name="colorPrimary">#0A192F</color>
+    <color name="colorPrimaryDark">#020C1B</color>
+    <color name="darkBackground">#0A192F</color>
+    <color name="surfaceColor">#112240</color>
+    <color name="textPrimary">#CCD6F6</color>
+    <color name="textSecondary">#8892B0</color>
+    <color name="borderColor">#233554</color>
+    <color name="dividerColor">#233554</color>
+
+    <!-- Linker Consistency Mappings -->
+    <color name="lightPrimary">#F0F2F5</color>
+    <color name="lightPrimaryDark">#E1E4E8</color>
+    <color name="lightSurface">#FFFFFF</color>
+    <color name="lightTextPrimary">#1A202C</color>
+    <color name="lightTextSecondary">#4A5568</color>
+
+    <!-- Login Compat -->
+    <color name="loginBackground">#0A192F</color>
+    <color name="loginCard">#112240</color>
+    <color name="loginText">#CCD6F6</color>
+    <color name="loginHint">#8892B0</color>
+    <color name="loginButton">#00BFA5</color>
+    <color name="colorPairedDevice">#2ECC71</color>
+    <color name="colorUnpairedDevice">#FFFFFF</color>
+</resources>
